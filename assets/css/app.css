@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Dongle&display=swap');
+
+.dongle-regular {
+  font-family: "Dongle", sans-serif !important; 
+  font-weight: 400;
+  font-style: normal; 
+  font-size: 24px;
+}
